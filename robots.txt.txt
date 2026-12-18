@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://chudurbudur.pages.dev/sitemap.xml
